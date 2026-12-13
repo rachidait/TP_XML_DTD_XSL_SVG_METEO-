@@ -18,11 +18,13 @@ Projet réalisé dans le cadre du module **XML / DTD / XSD / XSL / SVG**. L'obje
 
 ## 📸 Screenshot 1 : Résultat HTML après Transformation XSL
 
-![HTML](screenshot-html.png)
+<img width="791" height="629" alt="image" src="https://github.com/user-attachments/assets/24d3d20d-495a-48c2-bc3f-cb5630474be0" />
+
 
 ## 📸 Screenshot 2 : Histogramme SVG Animé après Transformation XSL
 
-![Histogramme SVG](screenshot-svg.png)
+<img width="958" height="479" alt="image" src="https://github.com/user-attachments/assets/f1760e0f-2e10-42d6-a610-14bf651f18fd" />
+
 
 > **Mesure du 2006-1-1 - 8 villes**
 > **Ville la plus chaude : Ouarzazat 29°**
